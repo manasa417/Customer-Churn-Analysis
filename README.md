@@ -1,4 +1,5 @@
-# Customer-Churn-Analys
+# Customer Churn Analysis Project
+
 ## 📊 Project Overview
 This project provides a comprehensive analysis of customer churn for a telecommunications company. It identifies key factors that influence customer retention and provides actionable business insights to reduce churn.
 
